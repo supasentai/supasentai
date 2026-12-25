@@ -1,13 +1,19 @@
-# Liam Nguyen
-
-**Backend & Full-Stack Software Engineer · Bachelor of Information Technology**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
+  <img alt="Liam Nguyen - Backend & Full-Stack Software Engineer" src="./assets/header-light.svg" width="100%" />
+</picture>
 
 Information Technology graduate focused on backend architecture, clean API design, and reliable PostgreSQL systems with .NET and NestJS. I build containerized services, automated CI pipelines, and practical AI and developer tools.
 
 [![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-dinhluong701-21262D?style=flat-square&logo=linkedin&logoColor=white&labelColor=0A66C2)](https://linkedin.com/in/dinhluong701)
 [![Email](https://img.shields.io/badge/Email-dinhluong701%40gmail.com-21262D?style=flat-square&logo=gmail&logoColor=white&labelColor=D14836)](mailto:dinhluong701@gmail.com)
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img alt="" src="./assets/divider-light.svg" width="100%" />
+</picture>
 
 ## Tech Stack
 
@@ -41,6 +47,14 @@ Information Technology graduate focused on backend architecture, clean API desig
     <source media="(prefers-color-scheme: dark)" srcset="./profile/top-langs-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./profile/top-langs-light.svg" />
     <img alt="Top Languages" src="./profile/top-langs-light.svg" height="165" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-blue-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-night-blue-light.svg" />
+    <img alt="3D Isometric GitHub Contributions" src="./profile-3d-contrib/profile-night-blue-light.svg" width="100%" />
   </picture>
 </p>
 

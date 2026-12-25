@@ -9,6 +9,7 @@ on:
       - main
     paths:
       - ".github/workflows/update-stats.yml"
+      - ".github/profile-3d-settings.json"
 
 permissions:
   contents: write
@@ -60,12 +61,19 @@ jobs:
           token: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
           fail_on_error: true
 
+      - name: Generate 3D isometric contribution graphs (Night Blue Light & Dark)
+        uses: yoshi389111/github-profile-3d-contrib@latest
+        env:
+          GITHUB_TOKEN: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+          SETTING_JSON: .github/profile-3d-settings.json
+
       - name: Commit updated stats cards
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile/*.svg
+          git add profile/*.svg profile-3d-contrib/*.svg
           if ! git diff --staged --quiet; then
-            git commit -m "chore: update GitHub stats cards"
+            git commit -m "chore: update GitHub stats and 3D contribution cards"
             git push
           fi
