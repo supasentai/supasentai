@@ -22,7 +22,7 @@ Information Technology graduate focused on backend architecture, clean API desig
 
 ## GitHub Activity & Streak
 
-<p>
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=supasentai&theme=github-dark-blue&hide_border=false&background=0D1117&border=30363D" />
     <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=supasentai&theme=default&hide_border=false&background=FFFFFF&border=D0D7DE&ring=0969DA&fire=0969DA&currStreakLabel=0969DA" />
@@ -30,12 +30,13 @@ Information Technology graduate focused on backend architecture, clean API desig
   </picture>
 </p>
 
-<p>
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile/stats-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./profile/stats-light.svg" />
     <img alt="Liam's GitHub Stats" src="./profile/stats-light.svg" height="165" />
   </picture>
+  &nbsp;
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile/top-langs-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./profile/top-langs-light.svg" />
