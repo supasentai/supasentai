@@ -24,9 +24,9 @@ Information Technology graduate focused on backend architecture, clean API desig
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=supasentai&theme=github-dark-blue&hide_border=false&background=0D1117&border=30363D" />
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=supasentai&theme=default&hide_border=false&background=FFFFFF&border=D0D7DE&ring=0969DA&fire=0969DA&currStreakLabel=0969DA" />
-    <img alt="GitHub Streak" src="https://streak-stats.demolab.com/?user=supasentai&theme=default&hide_border=false&background=FFFFFF&border=D0D7DE&ring=0969DA&fire=0969DA&currStreakLabel=0969DA" height="170" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=supasentai&theme=github-dark-blue&hide_border=false&background=0D1117&border=30363D&ring=EF4444&fire=FF4500&currStreakLabel=EF4444" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=supasentai&theme=default&hide_border=false&background=FFFFFF&border=D0D7DE&ring=DC2626&fire=EF4444&currStreakLabel=DC2626&sideNums=1F2328&currStreakNum=1F2328&sideLabels=1F2328&dates=656D76" />
+    <img alt="GitHub Streak" src="https://streak-stats.demolab.com/?user=supasentai&theme=default&hide_border=false&background=FFFFFF&border=D0D7DE&ring=DC2626&fire=EF4444&currStreakLabel=DC2626&sideNums=1F2328&currStreakNum=1F2328&sideLabels=1F2328&dates=656D76" height="170" />
   </picture>
 </p>
 
