@@ -1,2 +1,3 @@
-# Ignore local cloned helper repo
+# Ignore local cloned helper repo and standalone 3D portfolio site repo
 github-readme-stats/
+portfolio-3d/

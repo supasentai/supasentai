@@ -6,6 +6,7 @@
 
 Information Technology graduate focused on backend architecture, clean API design, and reliable PostgreSQL systems with .NET and NestJS. I build containerized services, automated CI pipelines, and practical AI and developer tools.
 
+[![Interactive 3D Portfolio](https://img.shields.io/badge/Interactive_3D_Portfolio-supasentai.github.io-21262D?style=flat-square&logo=threedotjs&logoColor=white&labelColor=0EA5E9)](https://supasentai.github.io)
 [![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-dinhluong701-21262D?style=flat-square&logo=linkedin&logoColor=white&labelColor=0A66C2)](https://linkedin.com/in/dinhluong701)
 [![Email](https://img.shields.io/badge/Email-dinhluong701%40gmail.com-21262D?style=flat-square&logo=gmail&logoColor=white&labelColor=D14836)](mailto:dinhluong701@gmail.com)
 
