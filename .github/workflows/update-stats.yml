@@ -61,6 +61,18 @@ jobs:
           token: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
           fail_on_error: true
 
+      - name: Fetch dark and light streak cards
+        run: |
+          mkdir -p profile
+          curl -fsSL "https://streak-stats.demolab.com/?user=${{ github.repository_owner }}&theme=github-dark-blue&hide_border=false&background=0D1117&border=30363D&ring=EF4444&fire=FF4500&currStreakLabel=EF4444" -o /tmp/streak-dark.svg
+          if grep -q "<svg" /tmp/streak-dark.svg && ! grep -qi "error" /tmp/streak-dark.svg; then
+            mv /tmp/streak-dark.svg profile/streak-dark.svg
+          fi
+          curl -fsSL "https://streak-stats.demolab.com/?user=${{ github.repository_owner }}&theme=default&hide_border=false&background=FFFFFF&border=D0D7DE&ring=DC2626&fire=EF4444&currStreakLabel=DC2626&sideNums=1F2328&currStreakNum=1F2328&sideLabels=1F2328&dates=656D76" -o /tmp/streak-light.svg
+          if grep -q "<svg" /tmp/streak-light.svg && ! grep -qi "error" /tmp/streak-light.svg; then
+            mv /tmp/streak-light.svg profile/streak-light.svg
+          fi
+
       - name: Generate 3D isometric contribution graphs (Night Blue Light & Dark)
         uses: yoshi389111/github-profile-3d-contrib@latest
         env:
